@@ -1,0 +1,24 @@
+.button {
+    border: solid 5px black;
+    border-radius: 5px;
+    color: black;
+    height: 20%;
+    width: 20%;
+}
+
+.button.clicked {
+    opacity: 50%;
+}
+
+#add.button {
+    background-color: green;
+}
+
+#subtract.button {
+    background-color: red;
+}
+
+#reset.button {
+    background-color: grey;
+    width: 40%;
+}
